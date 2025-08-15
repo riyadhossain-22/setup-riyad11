@@ -30,14 +30,14 @@ os.system('espeak -a 300 "cheaking.  update.    "')
 print("\033[1;92m{}>..𝐈𝐀𝐌 𝐓𝐄𝐑𝐌𝐔𝐗 𝐅𝐔𝐋𝐋 𝐒𝐄𝐓𝐔𝐏 𝐓𝐎𝐎𝐋𝐒...")
 os.system('espeak -a 300 " i am.    termux   full   setup   tools    "')
 print("\033[1;92m{}>..𝐈 𝐌𝐀𝐃𝐄 𝐁Y Riyad Hossain ...")
-os.system('espeak -a 300 " i.     made.    by.    md.     riyad.   hossain.    "')
+os.system('espeak -a 300 " i.     made.    by.    md.     shuaib.   islam.    "')
 
 #os.system("git pull")
 #os.system("pip install bs4")
 #os.system("pip install requests")
 #os.system("pip install mechanize")
 
-print("\033[1;92m{}>..𝐂𝐘𝐁𝐄𝐑 𝐊𝐈𝐍𝐆 RIYAD (𝐑𝐎𝐁𝐎𝐓) 𝐒𝐘𝐒𝐓𝐄𝐌 𝐈𝐍𝐒𝐓𝐀𝐋𝐈𝐍𝐆....\033[1;30m")
+print("\033[1;92m{}>..𝐂𝐘𝐁𝐄𝐑 𝐊𝐈𝐍𝐆 𝐒𝐔𝐘𝐀𝐈𝐁 (𝐑𝐎𝐁𝐎𝐓) 𝐒𝐘𝐒𝐓𝐄𝐌 𝐈𝐍𝐒𝐓𝐀𝐋𝐈𝐍𝐆....\033[1;30m")
 os.system('espeak -a 300 "Cyber.   King.   Riyad.   Robot.   system.   installing "')
 os.system("git pull")
 print("\033[1;92m{}>..𝐑𝐎𝐁𝐎𝐓 𝐈𝐍𝐒𝐓𝐀𝐋𝐋 𝐂𝐎𝐌𝐏𝐋𝐄𝐓𝐄..{√}\033[1;30m")
@@ -74,6 +74,7 @@ menu = ("""
 [𝟬𝟮]---𝐓𝐄𝐑𝐌𝐔𝐗 𝐅𝐔𝐋𝐋 𝐒𝐄𝐓𝐔𝐏
 [𝟬𝟯]--- MY FACEBOOK ID
 [𝟬𝟰]---𝐌𝐘 𝐓𝐄𝐋𝐄𝐆𝐑𝐀𝐌 𝐈𝐃
+[05] My github acount link
 [𝟎𝟎]---𝐓𝐄𝐑𝐌𝐔𝐗 𝐏𝐄𝐑𝐌𝐈𝐒𝐒𝐈𝐎𝐍
 
 """)
@@ -81,7 +82,7 @@ menu = ("""
 def lock():
 	option = input("""
 {⚜}⚜️ ENTER PASSWORD: """)
-	if option in ['nime']:
+	if option in ['riyad']:
 		os.system('clear')
 		moon()
 	else:
@@ -230,9 +231,14 @@ def channel():
 	os.system('xdg-open https://www.facebook.com/profile.php?id=61566385329817')
 def facebook ():
 	os.system('xdg-open https://t.me/@Rudrokhan1234')
-def talegram ():
+	def channel():
+	os.system('xdg-open https://www.facebook.com/profile.php?id=61566385329817')
+def facebook ():
+def telegram ():
 	print("𝐒𝐎𝐑𝐑𝐘 𝐅𝐎𝐑 𝐓𝐇𝐀𝐓")
-def permission():
+	def channel():
+	os.system('xdg-open https://github.com/dashboard')
+ def permission():
 	os.system('termux-setup-storage')
 
 lock()
